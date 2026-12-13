@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="surface" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(742 238) rotate(133) scale(880)">
+      <stop stop-color="#D5FAFC"/>
+      <stop offset="0.48" stop-color="#F5FBFA"/>
+      <stop offset="1" stop-color="#FFF0E8"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(458 438) rotate(48) scale(180)">
+      <stop stop-color="#F8FFFF"/>
+      <stop offset="0.42" stop-color="#7FE6EC"/>
+      <stop offset="1" stop-color="#31BDD4"/>
+    </radialGradient>
+    <filter id="soft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="halo" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="44"/>
+    </filter>
+  </defs>
+
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#surface)"/>
+
+  <g filter="url(#soft)" opacity="0.72">
+    <circle cx="222" cy="256" r="210" fill="#70E0EA"/>
+    <circle cx="820" cy="214" r="210" fill="#C5F7E7"/>
+    <circle cx="780" cy="820" r="238" fill="#FFB690"/>
+    <circle cx="210" cy="812" r="230" fill="#D7D1FA"/>
+  </g>
+
+  <circle cx="512" cy="512" r="182" fill="#5FD8E3" opacity="0.34" filter="url(#halo)"/>
+  <circle cx="512" cy="512" r="104" fill="url(#core)"/>
+  <circle cx="484" cy="480" r="24" fill="#F9FFFF" opacity="0.92"/>
+</svg>

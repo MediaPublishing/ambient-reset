@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ambient Reset for Mac | Breathing and break reminders</title>
+    <meta name="description" content="A native macOS menu-bar app that turns breathing, distance focus, and movement reminders into soft peripheral light instead of blocking interruptions.">
+    <meta name="theme-color" content="#edfafa">
+    <meta property="og:title" content="Ambient Reset">
+    <meta property="og:description" content="Notice the pause. Keep your place.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ambient-reset.pages.dev/">
+    <meta property="og:image" content="https://ambient-reset.pages.dev/assets/screenshots/ambient-reset-breathing.png?v=020">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://ambient-reset.pages.dev/">
+    <link rel="icon" href="/assets/app-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css?v=020">
+    <script src="/script.js?v=020" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ambient Reset home">
+        <img src="/assets/app-icon.svg" alt="" width="34" height="34">
+        <span>Ambient Reset</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <a href="#install">Install</a>
+        <a href="#resets">The resets</a>
+        <a href="#evidence">Evidence</a>
+        <a class="nav-github" href="https://github.com/MediaPublishing/ambient-reset" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy reveal">
+          <p class="kicker">Ambient Reset for Mac</p>
+          <h1>Notice the pause.<br>Keep your place.</h1>
+          <p class="hero-lede">
+            A soft glow in the corners of your screen guides two minutes of breathing every two active hours. Keep typing, look away for a moment, or skip the cue.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-action" href="/downloads/Ambient-Reset-0.2.0.zip" download>
+              Download for Mac ↓
+            </a>
+            <a class="text-action" href="#install">How to install</a>
+          </div>
+
+          <p class="access-note">v0.2.0 · ZIP, 1.6 MB · macOS 14+ · Apple silicon and Intel<br>Developer ID signed and notarized by Apple</p>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Ambient Reset breathing prompt on a Mac desktop">
+          <div class="desktop-stage">
+            <div class="stage-menu" aria-hidden="true">
+              <span>Document</span>
+              <span class="stage-menu-items">File&nbsp;&nbsp; Edit&nbsp;&nbsp; View</span>
+              <span class="stage-status">Breathe in&nbsp;&nbsp; 32s</span>
+            </div>
+
+            <div class="work-window" aria-hidden="true">
+              <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
+              <div class="work-copy">
+                <strong>Today’s working notes</strong>
+                <i></i><i></i><i></i><i class="short"></i>
+              </div>
+            </div>
+
+            <img class="hero-screenshot" src="/assets/screenshots/ambient-reset-breathing.png?v=020" alt="The first breathing preview with time remaining and a Skip button." width="462" height="548">
+          </div>
+
+          <div class="palette-control" aria-label="Preview Ambient Reset light palettes">
+            <span id="palette-name" aria-live="polite">Glow · Arctic</span>
+            <div class="palette-buttons">
+              <button class="palette is-active" type="button" data-palette="arctic" aria-label="Preview Arctic palette" aria-pressed="true"></button>
+              <button class="palette" type="button" data-palette="pearl" aria-label="Preview Pearl palette" aria-pressed="false"></button>
+              <button class="palette" type="button" data-palette="sage" aria-label="Preview Sage palette" aria-pressed="false"></button>
+              <button class="palette" type="button" data-palette="dawn" aria-label="Preview Dawn palette" aria-pressed="false"></button>
+              <button class="palette" type="button" data-palette="dusk" aria-label="Preview Dusk palette" aria-pressed="false"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="install" class="installation" aria-labelledby="install-title">
+        <div>
+          <p class="kicker">Getting started</p>
+          <h2 id="install-title">From ZIP to menu bar.</h2>
+          <a class="text-action" href="https://github.com/MediaPublishing/ambient-reset/releases/tag/v0.2.0">Release notes and checksum ↗</a>
+        </div>
+        <ol>
+          <li><strong>Open the <a href="/downloads/Ambient-Reset-0.2.0.zip" download>downloaded ZIP</a>.</strong> In Finder, drag Ambient Reset into Applications. If you’re updating, quit the previous version first.</li>
+          <li><strong>Launch Ambient Reset from Applications.</strong> Look for the small glow in the menu bar at the top of your screen. The app has no Dock icon.</li>
+          <li><strong>Follow the first glow.</strong> A 33-second preview starts after 15 seconds. Click the menu bar icon to skip it or open Settings with the sliders button.</li>
+        </ol>
+      </section>
+
+      <section class="thesis" id="why">
+        <div class="thesis-label reveal">The central insight</div>
+        <div class="thesis-copy reveal">
+          <h2>A reminder you can see while you type.</h2>
+          <p>
+            When you’re halfway through a sentence, a tiny timer is easy to miss. Light at the edges of the screen gives you a cue while your cursor stays exactly where you left it.
+          </p>
+        </div>
+      </section>
+
+      <section class="feature-story feature-story--light">
+        <div class="feature-visual peripheral-demo reveal" aria-hidden="true">
+          <div class="demo-work">
+            <span>Draft</span>
+            <strong>Keep working while the cue arrives.</strong>
+            <i></i><i></i><i></i>
+          </div>
+        </div>
+
+        <div class="feature-copy reveal">
+          <p class="feature-number">01</p>
+          <h2>Seen without being read.</h2>
+          <p>
+            Broad corner blooms register outside the center of your gaze. They never cover the document, take keyboard focus, or intercept a click.
+          </p>
+          <ul class="benefit-list">
+            <li><strong>Peripheral awareness</strong><span>Notice a cue even when the menu bar is outside your focus.</span></li>
+            <li><strong>Zero obstruction</strong><span>The middle of every display stays clear and usable.</span></li>
+            <li><strong>Safe on every Space</strong><span>Nonactivating panels ignore mouse input across attached displays.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="feature-story feature-story--menu">
+        <div class="feature-copy reveal">
+          <p class="feature-number">02</p>
+          <h2>Soft outside. Specific inside.</h2>
+          <p>
+            The glow carries no text. Open the menu only when you want the exact phase, time remaining, a way to skip, or a different reset.
+          </p>
+          <ul class="benefit-list">
+            <li><strong>One-glance guidance</strong><span>A short instruction and time are enough to follow the exercise.</span></li>
+            <li><strong>Always optional</strong><span>Every cue can be skipped, paused, or disabled.</span></li>
+            <li><strong>Optional sound</strong><span>Try a single tone in Settings. Audio cues stay off until you enable them.</span></li>
+            <li><strong>Five light palettes</strong><span>Choose Arctic, Pearl, Sage, Dawn or Dusk, then adjust the intensity.</span></li>
+          </ul>
+        </div>
+
+        <div class="screenshot-pair reveal">
+          <img src="/assets/screenshots/ambient-reset-breathing.png?v=020" alt="Active breathing cue in the Ambient Reset menu." width="462" height="548" loading="lazy">
+          <img src="/assets/screenshots/ambient-reset-settings.png?v=020" alt="Settings with a two-minute session every two hours and five glow colors." width="462" height="548" loading="lazy">
+        </div>
+      </section>
+
+      <section class="timing" id="timing">
+        <div class="timing-intro reveal">
+          <p class="feature-number">03</p>
+          <h2>Timing earns trust.</h2>
+          <p>A reminder that arrives at the wrong moment trains you to disable it. Ambient Reset treats timing as part of the interface.</p>
+        </div>
+
+        <div class="timing-steps">
+          <article class="reveal">
+            <span>Count what matters</span>
+            <h3>Active time at your Mac</h3>
+            <p>Only time spent actively using the Mac advances the schedule.</p>
+          </article>
+          <article class="reveal">
+            <span>Respect real pauses</span>
+            <h3>Time away counts as a break</h3>
+            <p>After 20 seconds of inactivity the focus timer resets. After two minutes the movement timer resets too.</p>
+          </article>
+          <article class="reveal">
+            <span>Avoid collisions</span>
+            <h3>Busy moments defer the cue</h3>
+            <p>Compatible resets can be grouped, and poorly timed cues wait instead of stacking.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="resets" id="resets">
+        <div class="section-heading reveal">
+          <p class="feature-number">Three small resets</p>
+          <h2>One quiet rhythm for a long day at the Mac.</h2>
+        </div>
+
+        <div class="reset-row reveal">
+          <span class="reset-time">2 min</span>
+          <div><h3>Breathe</h3><p>Follow the light through each breath. In Settings → Rhythm, choose 1, 2, 3 or 5 minutes and an interval of 30 minutes or 1, 2, 3 or 4 hours.</p></div>
+          <span class="reset-when">Every 2 active hours</span>
+        </div>
+        <div class="reset-row reveal">
+          <span class="reset-time">20 sec</span>
+          <div><h3>Look far</h3><p>Shift focus away from the screen after sustained active work.</p></div>
+          <span class="reset-when">After 30 active minutes</span>
+        </div>
+        <div class="reset-row reveal">
+          <span class="reset-time">2 min</span>
+          <div><h3>Move</h3><p>Stand or walk without turning the reset into a workout.</p></div>
+          <span class="reset-when">After 60 active minutes</span>
+        </div>
+      </section>
+
+      <section class="privacy">
+        <div class="privacy-copy reveal">
+          <p class="feature-number">04</p>
+          <h2>Your work stays private.</h2>
+          <p>
+            Ambient Reset does not need an account, analytics SDK, notification permission, screen recording, microphone, or camera. It reads only the elapsed time since recent keyboard or mouse activity. It never records the events themselves.
+          </p>
+        </div>
+
+        <div class="privacy-facts reveal" aria-label="Privacy properties">
+          <span>No cloud</span>
+          <span>No pixels read</span>
+          <span>No key contents</span>
+          <span>No behavioral analytics</span>
+        </div>
+      </section>
+
+      <section class="evidence" id="evidence">
+        <div class="section-heading reveal">
+          <p class="feature-number">Research</p>
+          <h2>What the studies tested.</h2>
+          <p>These studies informed the exercises. The timing in Ambient Reset is a practical choice for desk work. The app itself has not been clinically tested.</p>
+        </div>
+
+        <div class="evidence-list">
+          <article class="reveal">
+            <h3>Cyclic sighing</h3>
+            <p>A month-long randomized study found improvements in mood and breathing rate with five minutes of practice a day. The study did not test our two-minute sessions every two active hours.</p>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/36630953/" target="_blank" rel="noopener noreferrer">Read the study on PubMed</a>
+          </article>
+          <article class="reveal">
+            <h3>Distance focus reminders</h3>
+            <p>A small study reported lower subjective digital-eye-strain and dry-eye symptoms during 20-20-20 reminders, without clear improvement in objective ocular-surface measures.</p>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/35963776/" target="_blank" rel="noopener noreferrer">Read the study on PubMed</a>
+          </article>
+          <article class="reveal">
+            <h3>Breaking up sitting</h3>
+            <p>A systematic review found benefits in some post-meal markers when prolonged sitting was interrupted, with light walking generally outperforming standing. The one-hour default is pragmatic.</p>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/35147898/" target="_blank" rel="noopener noreferrer">Read the review on PubMed</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <img src="/assets/app-icon.svg" alt="" width="96" height="96" class="reveal">
+        <div class="reveal">
+          <h2>Try your first 33 seconds.</h2>
+          <p>Start with the preview. Adjust the rhythm whenever you like.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="/downloads/Ambient-Reset-0.2.0.zip" download>Download for Mac ↓</a>
+            <a class="text-action" href="https://github.com/MediaPublishing/ambient-reset">View source on GitHub ↗</a>
+          </div>
+          <small><a href="#install">Installation instructions</a> · macOS 14 or later · Apple silicon and Intel</small>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Ambient Reset</span>
+      <span>Built for macOS 14+</span>
+      <a href="https://github.com/MediaPublishing/ambient-reset" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </footer>
+  </body>
+</html>
