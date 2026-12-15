@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ambient Reset for Mac | Breathing and break reminders</title>
     <meta name="description" content="A native macOS menu-bar app that turns breathing, distance focus, and movement reminders into soft peripheral light instead of blocking interruptions.">
-    <meta name="theme-color" content="#edfafa">
+    <meta name="theme-color" content="#fff8ef">
     <meta property="og:title" content="Ambient Reset">
-    <meta property="og:description" content="Notice the pause. Keep your place.">
+    <meta property="og:description" content="Room to breathe while you work.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ambient-reset.pages.dev/">
-    <meta property="og:image" content="https://ambient-reset.pages.dev/assets/screenshots/ambient-reset-breathing.png?v=020">
+    <meta property="og:image" content="https://ambient-reset.pages.dev/assets/breath.webp">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://ambient-reset.pages.dev/">
     <link rel="icon" href="/assets/app-icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/styles.css?v=020">
+    <link rel="stylesheet" href="/styles.css?v=021">
     <script src="/script.js?v=020" defer></script>
   </head>
   <body>
@@ -37,14 +37,11 @@
     </header>
 
     <main id="main">
-      <section class="hero" id="top">
-        <div class="hero-copy reveal">
-          <p class="kicker">Ambient Reset for Mac</p>
-          <h1>Notice the pause.<br>Keep your place.</h1>
-          <p class="hero-lede">
-            A soft glow in the corners of your screen guides two minutes of breathing every two active hours. Keep typing, look away for a moment, or skip the cue.
-          </p>
-
+      <section class="morning" id="top">
+        <img class="portrait" src="/assets/breath.webp" width="1672" height="941" fetchpriority="high" alt="">
+        <div class="intro">
+          <h1>Room to<br><em>breathe.</em></h1>
+          <p>As you work, a soft glow at the edges of your Mac screen guides your breathing. You can keep writing, right through the next breath.</p>
           <div class="hero-actions">
             <a class="primary-action" href="/downloads/Ambient-Reset-0.2.0.zip" download>
               Download for Mac ↓
@@ -52,7 +49,16 @@
             <a class="text-action" href="#install">How to install</a>
           </div>
 
-          <p class="access-note">v0.2.0 · ZIP, 1.6 MB · macOS 14+ · Apple silicon and Intel<br>Developer ID signed and notarized by Apple</p>
+          <p class="access-note">macOS 14+ · Apple silicon &amp; Intel · 1.6 MB</p>
+        </div>
+      </section>
+
+      <section class="hero" id="why">
+        <div class="hero-copy reveal">
+          <p class="kicker">Ambient Reset for Mac</p>
+          <h2>Stay with<br>your thought.</h2>
+          <p class="hero-lede">You’re halfway through a sentence when the corners of your screen begin to glow. Follow the light for two minutes, or just finish the sentence. There’s nothing to dismiss.</p>
+          <p class="hero-lede">By default, the glow returns every two hours of active work. Try the five colors here.</p>
         </div>
 
         <div class="hero-visual reveal" aria-label="Ambient Reset breathing prompt on a Mac desktop">
@@ -90,24 +96,14 @@
       <section id="install" class="installation" aria-labelledby="install-title">
         <div>
           <p class="kicker">Getting started</p>
-          <h2 id="install-title">From ZIP to menu bar.</h2>
-          <a class="text-action" href="https://github.com/MediaPublishing/ambient-reset/releases/tag/v0.2.0">Release notes and checksum ↗</a>
+          <h2 id="install-title">Your first breath.</h2>
+          <a class="text-action" href="https://github.com/MediaPublishing/ambient-reset/releases/tag/v0.2.0">v0.2.0 · Release notes and checksum ↗</a>
         </div>
         <ol>
-          <li><strong>Open the <a href="/downloads/Ambient-Reset-0.2.0.zip" download>downloaded ZIP</a>.</strong> In Finder, drag Ambient Reset into Applications. If you’re updating, quit the previous version first.</li>
+          <li><strong>Open the <a href="/downloads/Ambient-Reset-0.2.0.zip" download>downloaded ZIP</a>.</strong> The app is signed and notarized by Apple. In Finder, drag Ambient Reset into Applications. If you’re updating, quit the previous version first.</li>
           <li><strong>Launch Ambient Reset from Applications.</strong> Look for the small glow in the menu bar at the top of your screen. The app has no Dock icon.</li>
           <li><strong>Follow the first glow.</strong> A 33-second preview starts after 15 seconds. Click the menu bar icon to skip it or open Settings with the sliders button.</li>
         </ol>
-      </section>
-
-      <section class="thesis" id="why">
-        <div class="thesis-label reveal">The central insight</div>
-        <div class="thesis-copy reveal">
-          <h2>A reminder you can see while you type.</h2>
-          <p>
-            When you’re halfway through a sentence, a tiny timer is easy to miss. Light at the edges of the screen gives you a cue while your cursor stays exactly where you left it.
-          </p>
-        </div>
       </section>
 
       <section class="feature-story feature-story--light">
@@ -121,14 +117,14 @@
 
         <div class="feature-copy reveal">
           <p class="feature-number">01</p>
-          <h2>Seen without being read.</h2>
+          <h2>The page stays yours.</h2>
           <p>
-            Broad corner blooms register outside the center of your gaze. They never cover the document, take keyboard focus, or intercept a click.
+            Keep your eyes on the paragraph, your hands on the keyboard. The light stays at the edges, even when you switch screens.
           </p>
           <ul class="benefit-list">
             <li><strong>Peripheral awareness</strong><span>Notice a cue even when the menu bar is outside your focus.</span></li>
             <li><strong>Zero obstruction</strong><span>The middle of every display stays clear and usable.</span></li>
-            <li><strong>Safe on every Space</strong><span>Nonactivating panels ignore mouse input across attached displays.</span></li>
+            <li><strong>Across displays</strong><span>Click straight through the glow on any connected screen.</span></li>
           </ul>
         </div>
       </section>
@@ -136,7 +132,7 @@
       <section class="feature-story feature-story--menu">
         <div class="feature-copy reveal">
           <p class="feature-number">02</p>
-          <h2>Soft outside. Specific inside.</h2>
+          <h2>Make it yours.</h2>
           <p>
             The glow carries no text. Open the menu only when you want the exact phase, time remaining, a way to skip, or a different reset.
           </p>
@@ -157,8 +153,8 @@
       <section class="timing" id="timing">
         <div class="timing-intro reveal">
           <p class="feature-number">03</p>
-          <h2>Timing earns trust.</h2>
-          <p>A reminder that arrives at the wrong moment trains you to disable it. Ambient Reset treats timing as part of the interface.</p>
+          <h2>Already took a break?</h2>
+          <p>If you step away to make coffee, that time counts toward your next eye or movement break.</p>
         </div>
 
         <div class="timing-steps">
